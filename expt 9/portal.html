@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <style>
+        body {
+            background-image: url(student_portal_blue_background.jpg);
+            color:rgb(253, 251, 251) ;  
+            padding-top: 0%;
+            margin: 0%;
+           
+        }
+        h1 {
+            background-color: brown;
+            width: 100%;
+            font-size: 45px;
+            margin: 0%;
+            padding: 1%;
+        }
+         h1:hover{
+        color: rgb(0, 0, 0);
+       background-color: rgb(222, 178, 245);
+       border: 2px solid rgb(42, 0, 228);
+        font-size: 40px;
+        text-align: center;
+        transform: scale(1.8);
+         }
+          h2:hover{
+        color: rgb(205, 17, 17);
+        border: 5px solid rgb(140, 0, 84);
+        font-size: 30px;
+        background-color: rgba(150, 248, 255,0.5);
+    }
+            .demo-link:link {
+      color: blue;                 /* a link not yet visited */
+    }
+        #pq {
+            padding: 1%;
+            background-color:  brown;
+            font-size: larger;
+            margin: 0%;
+            width: 100%;
+        }
+        nav a{
+            background-color: black;
+          color: aliceblue;
+          padding: 15px 75px;
+          font-size: larger;
+          text-decoration: none;
+          
+        }
+        nav a:hover {
+            background-color: rgb(148, 138, 0);
+        }
+        nav {
+             width: 100%;
+             margin: 0%;
+             padding: 15px;
+        }
+        #pp {
+            padding-left: 2%;
+            width: 70%;
+            
+        }
+        .welcome-box {
+    background-color: white;
+    color: brown;
+    padding: 20px;
+    margin: 30px 8%;
+    border-radius: 12px;
+    border: 2px solid #a32626;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: fit-content;
+}
+
+.welcome-box h2 {
+    margin: 0;
+    font-size: 28px;
+} 
+.content-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 45px auto;
+    padding: 0 20px;
+    max-width: 1200px;
+}
+
+.welcome-box {
+    background: white;
+    color: #ad2929;
+    padding: 30px;
+    border: 2px solid #ad2929;
+    border-radius: 18px;
+    flex: 1;
+    min-height: 180px;
+    box-sizing: border-box;
+}
+
+.login-box {
+    background: white;
+    color: #ad2929;
+    padding: 30px;
+    border: 2px solid #ad2929;
+    border-radius: 18px;
+    width: 750px;
+    box-sizing: border-box;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+#hello {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+#q {
+    text-align: center;
+    margin-bottom: 20px;
+}
+#submit-btn {
+    display: block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #ad2929;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+#submit-btn:hover {
+    transform: scale(1.8);
+}
+    .login-box {
+        width: 70%;
+    }
+    .focus-box {
+      display:inline-block;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 2px solid #999;
+      border-radius: 4px;
+    }
+     .focus-box:focus {
+      border-color: #1976d2;
+      background-color: #e3f2fd;
+    }
+     .abc::after{
+            content: " *";
+            color: rgb(234, 9, 255);
+            font-weight: bold;
+        }
+
+
+
+         
+    </style>
+</head>
+<body>
+    <div>
+        <h1 align="center">
+            CHITKARA UNIVERSITY
+        </h1>
+         <p align="center" id="pq">Student Portal | first semester</p>    
+    </div>
+    
+    <nav align="center">
+        <a href="Attendance.html" target="_blank">Attendance  </a>
+        <a href="courses">courses  </a>
+        <a href="Assignments">Assignments  </a>
+        <a href="clubs">Clubs joined</a> 
+    </nav>
+    <center>
+   <div class="welcome-box" id="pp">
+    <h2>WELCOME TO STUDENT PORTAL</h2>
+    <p id="o" class="abc">Login to aceess your account</p>
+   </div>
+  <form>
+   <div class="welcome-box" id="e">
+    <h2 id="q">LOGIN</h2>
+    <label >EMAIL:</label>
+    <input type="email" placeholder="Enter your email"class="focus-box" required>
+    <label >Phone No.</label>
+    <input type="tel" placeholder="Enter your phone number" maxlength="10" required class="focus-box">
+    <label>Create Password</label>
+    <input type="password" placeholder="Create a password"maxlength="12"  required class="focus-box"><br>
+    <label id="hello">Confirm Password</label>
+    <input type="password" placeholder="Confirm your password"maxlength="12"  required class="focus-box">
+    <button id="submit-btn" type="submit">Submit</button>
+   </div>
+    </center>
+    </form>
+
+    
+</body>
+</html>

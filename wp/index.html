@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VentureX | Home</title>
+
+<style>
+      *{
+        margin:0;padding:0;box-sizing:border-box
+    }
+   body{
+            font-family:Arial;background:#080d1b;color:white
+        }
+
+header{
+    background:#10182c;padding:22px 8%
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px
+}
+.logo{
+    font-size:28px
+}
+.logo span{
+    color:#a78bfa
+}
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    flex-wrap:wrap
+}
+nav a{
+    color:white;
+    text-decoration:none
+}
+nav a:hover{
+    color:#a78bfa
+}
+.btn{
+    background:#8b5cf6;padding:12px 22px;
+    border-radius:6px
+}
+.hero{
+    min-height:80vh;display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px 8%;
+    gap:40px;
+    background:linear-gradient(120deg,#171d40,#080d1b)
+}
+.content{
+    max-width:550px
+}
+.tag{
+    color:#a78bfa;
+    letter-spacing:3px;
+    margin-bottom:20px
+}
+h1{
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:20px
+}
+h1 span{
+    color:#a78bfa
+}
+p{
+    color:#cbd5e1;
+    line-height:1.8
+}
+.buttons{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap
+}
+.buttons a{
+    padding:14px 22px;
+    border-radius:6px;
+    text-decoration:none
+}
+.primary{
+    background:#8b5cf6;
+    color:white
+}
+.secondary{
+    border:1px solid #a78bfa;
+    color:white
+}
+.hero img{
+    width:45%;
+    max-width:500px;
+    border-radius:15px
+}
+.info{
+    text-align:center;
+    padding:65px 8%
+}
+.info h2{
+    font-size:35px;
+    margin-bottom:20px
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:35px
+}
+.card{background:#151e36;padding:30px;border-radius:12px}
+.card h3{margin-bottom:15px}
+footer{text-align:center;background:#050914;padding:35px}
+footer p{margin-top:12px}
+@media(max-width:800px){
+.hero{flex-direction:column;text-align:center}
+.hero img{width:100%}
+h1{font-size:40px}
+.cards{grid-template-columns:1fr}
+nav{justify-content:center}
+}
+</style>
+</head>
+
+<body>
+<header>
+<nav>
+<h2 class="logo">Venture<span>X</span></h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="ideas.html">Ideas</a></li>
+<li><a href="stories.html">Success Stories</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="content">
+<p class="tag">THINK BIG | START SMALL | GROW FAST </p>
+<h1>Great Ideas Build <span>Great Businesses.</span></h1>
+<p>Welcome to VentureX, a platform that inspires young minds to explore entrepreneurship, develop innovative ideas and build successful businesses.</p>
+<div class="buttons">
+<a href="ideas.html" class="primary">Explore Ideas</a>
+<a href="about.html" class="secondary">Learn More</a>
+</div>
+</div>
+<img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900" alt="Startup team working together">
+</section>
+
+<section class="info">
+<h2>Start Your Entrepreneurial Journey</h2>
+<p>Discover opportunities, learn new skills and turn your ideas into reality.</p>
+<div class="cards">
+<div class="card"><h3>💡 Innovation</h3><p>Think creatively and develop unique solutions.</p></div>
+<div class="card"><h3>🚀 Growth</h3><p>Transform small ideas into successful businesses.</p></div>
+<div class="card"><h3>🌍 Impact</h3><p>Create positive change through entrepreneurship.</p></div>
+</div>
+</section>
+
+<footer>
+<h2>Venture<span style="color:#a78bfa">X</span></h2>
+<p>Empowering the next generation of entrepreneurs.</p>
+<p>© 2026 VentureX All Rights Reserved.</p>
+</footer>
+</body>
+</html>
